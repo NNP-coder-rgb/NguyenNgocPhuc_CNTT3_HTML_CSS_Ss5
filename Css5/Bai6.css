@@ -1,0 +1,17 @@
+.header {
+  text-align: center;
+  background-color: rgb(176, 226, 245);
+}
+.main {
+  text-align: center;
+}
+h1 {
+  color: #1e90ff;
+}
+h2 {
+  color: #1e90ff;
+}
+img:hover {
+  cursor: pointer;
+  color: #e6f7ff;
+}

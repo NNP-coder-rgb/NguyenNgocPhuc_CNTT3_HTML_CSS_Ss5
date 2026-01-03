@@ -1,0 +1,18 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+.form {
+  text-align: center;
+}
+input {
+  border-color: #1e90ff;
+}
+textarea {
+  border-color: #1e90ff;
+}
+h2 {
+  color: #1e90ff;
+}
+button {
+  background-color: #00bfff;
+}
